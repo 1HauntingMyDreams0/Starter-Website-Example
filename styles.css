@@ -1,0 +1,296 @@
+/* ==============================
+   1. BASE STYLES
+   (body, fonts, global rules)
+============================== */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(30, 0, 50);
+    color: #eee;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* IMAGES */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* ==============================
+   2. LAYOUT
+   (structure, containers, spacing)
+============================== */
+
+/* CONTAINERS */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+/* MAIN */
+main {
+    padding: 20px;
+    flex: 1;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+/* CONTAINERS */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+/* ==============================
+   3. COMPONENTS
+   (header, nav, footer, buttons)
+============================== */
+
+/* HEADER */
+.site-header {
+    background-color: #222;
+    padding: 20px;
+    text-align: center;
+}
+
+/* NAV */
+.navbar {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #eee;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* FOOTER */
+.site-footer {
+    background-color: #222;
+    text-align: center;
+    padding: 10px;
+}
+
+.footer-links {
+    margin-top: 10px;
+}
+
+.footer-links a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+    color: #fff;
+}
+
+/* ==============================
+   4. PRODUCT CARDS
+   (reusable UI component)
+============================== */
+
+.product-card {
+    background: #111;
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-align: center;
+
+    max-width: 300px;
+    margin: 1rem;
+
+    box-shadow: 0 0 25px rgba(119, 5, 96, 0.589);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.product-card {
+    flex: 1 1 250px;
+}
+
+/* Title */
+.product-card h3 {
+    margin: 1rem 0 0.5rem;
+}
+
+/* Text */
+.product-card p {
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+/* Button */
+.product-btn {
+    display: inline-block;
+    padding: 12px 20px;
+
+    background-color: #c084fc;
+    /* purple */
+    color: white;
+
+    border-radius: 8px;
+    text-decoration: none;
+
+    font-weight: bold;
+    text-align: center;
+
+    transition: 0.2s;
+}
+
+.product-btn:hover {
+    background-color: #a855f7;
+    transform: scale(1.05);
+}
+
+.product-btn:active {
+    transform: scale(0.98);
+}
+
+/* Make card links look normal */
+.product-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.product-link:hover .product-card {
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+
+/* ==============================
+   5. PRODUCT GRID
+============================== */
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* ==============================
+   6. PAGE / TYPOGRAPHY
+   (content styling)
+============================== */
+
+/* SECTIONS */
+section {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #333;
+}
+
+/* H1-H6 */
+h2 {
+    font-size: 1.6rem;
+    margin-top: 40px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+/* ==============================
+   7. UTILITIES
+============================== */
+
+.text-center {
+    text-align: center;
+}
+
+.mt-20 {
+    margin-top: 20px;
+}
+
+/* ==============================
+   8. RESPONSIVE (MOBILE)
+   (for smaller screens)
+============================== */
+
+/* MEDIA */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 8px 0;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+}
+
+/* ==============================
+   9. PRODUCT PAGE
+============================== */
+
+.product-page {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-image img {
+    max-width: 400px;
+    width: 100px;
+    border-radius: 12px;
+}
+
+.product-details {
+    max-width: 400px;
+}
+
+.product-details h2 {
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 1.4rem;
+    color: #c084cf; /* purple accent */
+    margin-bottom: 15px;
+}
+
+.description {
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+.back-link {
+    display: block;
+    margin-top: 15px;
+    color: #aaa;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    color: #fff;
+}
